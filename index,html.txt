@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refleksi Dampak Digital Business pada Masa Depan Karier</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2docx/1.0.5/html2docx.umd.min.js"></script>
+    <style>
+        body {
+            font-family: 'Calibri', 'Segoe UI', sans-serif;
+            line-height: 1.5;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #000000;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+            border-radius: 8px;
+            min-height: 1123px; /* A4 height in pixels */
+        }
+        h1 {
+            font-size: 20pt;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: bold;
+            color: #2c3e50;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+        }
+        h2 {
+            font-size: 14pt;
+            margin-top: 30px;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #2980b9;
+            padding-bottom: 5px;
+            border-bottom: 1px dashed #ddd;
+        }
+        p {
+            font-size: 12pt;
+            text-align: justify;
+            margin-bottom: 15px;
+            text-indent: 0.5in;
+            line-height: 1.6;
+        }
+        .download-btn {
+            display: block;
+            width: 280px;
+            margin: 30px auto;
+            padding: 14px;
+            background: linear-gradient(to right, #2c3e50, #4ca1af);
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border: none;
+            font-size: 14pt;
+        }
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 7px 10px rgba(0, 0, 0, 0.15);
+            background: linear-gradient(to right, #34495e, #5dbcc7);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .header div {
+            margin-bottom: 5px;
+            font-size: 12pt;
+        }
+        .footer {
+            margin-top: 50px;
+            text-align: right;
+            font-size: 11pt;
+            color: #7f8c8d;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        .student-info {
+            margin: 25px 0;
+            text-align: center;
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        .student-info div {
+            margin-bottom: 8px;
+            font-size: 12pt;
+        }
+        .document-title {
+            font-size: 16pt;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        .course-title {
+            font-size: 14pt;
+            color: #7f8c8d;
+            margin-bottom: 20px;
+        }
+        @media print {
+            .download-btn {
+                display: none;
+            }
+            body {
+                background: none;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container" id="document-content">
+        <div class="header">
+            <div class="document-title">INDIVIDUAL ASSIGNMENT: REFLECTION</div>
+            <div class="course-title">DIGITAL BUSINESS AND CAREER FUTURE</div>
+        </div>
+        
+        <div class="student-info">
+            <div>Nama: VANDELA TRIAGO MANANTA</div>
+            <div>NIM: 2902751424</div>
+        </div>
+        
+        <h1>REFLECTION: DAMPAK DIGITAL BUSINESS PADA MASA DEPAN KARIER</h1>
+        
+        <h2>1. Pendahuluan</h2>
+        <p>Perkembangan digital business telah mengubah hampir seluruh aspek kehidupan manusia, mulai dari cara berkomunikasi, berbelanja, hingga bekerja. Transformasi ini juga berpengaruh besar terhadap dunia karier, termasuk pada bidang yang saya minati. Di era sekarang, teknologi bukan hanya sekadar alat pendukung, tetapi sudah menjadi inti dari hampir semua model bisnis. Karena itu, saya perlu memahami bagaimana digital business akan memengaruhi masa depan karier saya agar bisa memanfaatkan peluang sekaligus menghadapi tantangan yang muncul.</p>
+        
+        <h2>2. Peluang</h2>
+        <p>Salah satu peluang terbesar dari digital business adalah keterbukaan akses ke pasar global. Dengan adanya teknologi digital, saya dapat menjangkau konsumen, klien, atau mitra bisnis lintas negara tanpa harus memiliki kehadiran fisik. Hal ini membuka kesempatan untuk mengembangkan usaha atau karier dalam skala yang lebih luas. Misalnya, jika saya bekerja di bidang pemasaran, digital marketing memungkinkan saya menggunakan data analytics untuk memahami perilaku konsumen dan memberikan solusi yang lebih personal.</p>
+        
+        <p>Selain itu, digital business juga memberi peluang untuk menciptakan efisiensi kerja. Otomatisasi, penggunaan artificial intelligence (AI), dan cloud computing memungkinkan pekerjaan dilakukan lebih cepat, murah, dan akurat. Hal ini berarti saya bisa fokus pada aktivitas yang lebih strategis seperti inovasi dan pengambilan keputusan, bukan sekadar pekerjaan rutin.</p>
+        
+        <p>Tidak kalah penting, digital business juga menciptakan peluang karier baru yang sebelumnya tidak ada. Profesi seperti data analyst, digital strategist, UI/UX designer, dan e-commerce specialist kini sangat dibutuhkan. Hal ini memberi saya banyak pilihan jalur karier sesuai minat dan kemampuan saya.</p>
+        
+        <h2>3. Tantangan</h2>
+        <p>Namun, di balik peluang besar tersebut, ada tantangan signifikan yang harus saya hadapi. Pertama adalah masalah kompetisi global. Karena teknologi membuka akses untuk semua orang, maka persaingan menjadi jauh lebih ketat. Saya tidak hanya bersaing dengan orang lokal, tetapi juga dengan profesional dari seluruh dunia. Hal ini menuntut saya untuk terus meningkatkan keterampilan agar tetap relevan.</p>
+        
+        <p>Kedua, ada tantangan dari sisi adaptasi teknologi. Perkembangan digital sangat cepat, sehingga kemampuan yang relevan hari ini bisa jadi usang dalam beberapa tahun ke depan. Saya perlu terus belajar, mengikuti tren, dan beradaptasi agar tidak tertinggal.</p>
+        
+        <p>Selain itu, digital business juga menghadirkan tantangan dalam hal privasi dan keamanan data. Misalnya, ketika bekerja di industri yang mengandalkan data pelanggan, saya harus paham tentang regulasi perlindungan data dan memastikan semua proses bisnis berjalan secara etis dan aman.</p>
+        
+        <h2>4. Studi Kasus Referensi</h2>
+        <p>Dari case study yang dibahas di kelas, saya melihat bagaimana Amazon berhasil tumbuh dari sekadar toko buku online menjadi raksasa digital dengan layanan cloud (AWS) dan berbagai inovasi lainnya. Keberhasilan Amazon tidak hanya karena menjual produk secara online, tetapi juga karena mampu mengintegrasikan teknologi dalam seluruh aspek bisnisnya. Contoh lain adalah Uber, yang memanfaatkan aplikasi mobile, GPS, dan digital payment untuk merevolusi transportasi. Dari kedua contoh ini saya belajar bahwa kesuksesan digital business bukan hanya tentang teknologi, tetapi juga bagaimana teknologi tersebut digunakan untuk menciptakan nilai bagi konsumen.</p>
+        
+        <h2>5. Kesimpulan</h2>
+        <p>Secara keseluruhan, saya percaya digital business akan sangat memengaruhi masa depan karier saya, baik dengan membuka peluang baru maupun menghadirkan tantangan yang harus diantisipasi. Peluang seperti pasar global, efisiensi kerja, dan lahirnya profesi baru memberi saya motivasi untuk terus berkembang. Namun, saya juga harus siap menghadapi tantangan berupa persaingan global, kecepatan perkembangan teknologi, dan isu keamanan data. Dengan mempelajari case study perusahaan digital sukses, saya menyadari pentingnya inovasi, adaptasi, dan pemanfaatan teknologi secara strategis. Refleksi ini membuat saya semakin yakin bahwa untuk berhasil di era digital, saya perlu terus belajar, berpikir kritis, dan berani mengambil inisiatif.</p>
+        
+        <div class="footer">
+            <div>Semarang, 2025</div>
+        </div>
+    </div>
+
+    <button class="download-btn" onclick="exportToDocx()">Unduh sebagai Dokumen Word</button>
+
+    <script>
+        function exportToDocx() {
+            // Using html2docx library to convert HTML content to Word document
+            const documentContent = document.getElementById('document-content');
+            
+            // Convert the HTML content to a Blob
+            const blob = html2docx(documentContent.innerHTML);
+            
+            // Create a download link and trigger the download
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Individual_Assignment_Reflection_Full.docx';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
